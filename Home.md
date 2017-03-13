@@ -7,6 +7,10 @@ The flex sensor is a variable resistor like no other. The resistance of the flex
 One side of the sensor is printed with a polymer ink that has conductive particles embedded in it. When the sensor is straight, the particles give the ink a resistance of about 10K Ohms. when the sensor is bent away from the ink, the conductive particles move further apart from each other, hence increases the resistances; The bend sensor is generate from 
 60K Ohms to 75K Ohms depending on the angle that it's bent.
 
+**Objective**
+
+
+
 **Materials Needed**
 
 **Issues**
