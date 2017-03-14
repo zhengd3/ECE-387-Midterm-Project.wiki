@@ -87,4 +87,6 @@ My original objective for the project it to toggle on and off multiple LEDs depe
 
 **Citation**
 
-[Source](http://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/?ALLSTEPS)
+* [Source 1](http://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/?ALLSTEPS)
+* [Source 2](https://www.youtube.com/watch?v=4RO0KdsH93o)
+* [Source 3](https://www.youtube.com/watch?v=WKUfcxjvUI4)
