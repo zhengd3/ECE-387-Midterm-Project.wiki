@@ -21,4 +21,22 @@ The Components needed for this project are the following:
 * LEDs
 * Resistors
 
+**Calculating for the maximum voltage output**
+
+To calculate for the maximum voltage output, I used Voltage divider formula: 
+
+(Vout) = ((Vin) * ((R1) / (R1 + R2)))
+
+whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount from flex sensor, and R2 is the resistance amount for a constant resistor. 
+
+**The Circuit**
+
+The following is the circuit for this project. 
+1. Connect 5V to VCC. 
+2. GND to GND.
+3. Connect Pin A0 to flex sensor.
+4. Connect Pin 3 to red LED.
+5. Connect Pin 6 to green LED.
+
+
 **Issues**
