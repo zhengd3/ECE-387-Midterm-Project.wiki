@@ -87,9 +87,9 @@ Finally to print out the resistance amount and bend angle do the following:
 # **Issues/Challenges**
 My original objective for the project it to toggle on and off multiple LEDs depending on what angle it's bend, however do to the fact that the sensor itself have a tolerance of about + or - 30%, it is quite difficult for me to manage this objective, therefore I decided to make one LED fade and the other light up when sensor is straight, and vice versa when it's bend, as well as displaying the resistance amount and bend angle.
 
-Some challenges that I've came across are figuring out the right amount of resistance for the LEDs and flex sensors. when I put too much resistance, the light became too dim, vice versa when I put too little resistance, the light won't turn off all the way.
+Some challenges that I've came across are figuring out the right amount of resistance for the LEDs and flex sensors. when I put too much resistance, the light became too dim, vice versa when I put too little resistance, the light won't turn off all the way. At last, I used the voltage divider formula to figure out the resistor for the sensor, and 1K Ohm resistors for both LEDs.
 
-One other challenge I had is identifying the analog values (ADC) for each LEDs.
+One other challenge I had is identifying the analog values (ADC) for each LEDs. After trying multiple combination for the values, I finally manage to get it to work properly. 
 
 # **Citation**
 * [Source 1](http://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/?ALLSTEPS)
