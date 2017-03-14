@@ -1,18 +1,14 @@
-**Introduction**
-
+# **Introduction**
 The flex sensor is a variable resistor like no other. The resistance of the flex sensor increase as the body of the components bends. This type of sensor is commonly used in the Nintendo Power Glove. They can also be used as door sensors, robot whisker sensors, as well as primary components in creating sentient stuffed animals.
 
-**How the sensor works**
-
+# **How the sensor works**
 One side of the sensor is printed with a polymer ink that has conductive particles embedded in it. When the sensor is straight, the particles give the ink a resistance of about 10K Ohms. when the sensor is bent away from the ink, the conductive particles move further apart from each other, hence increases the resistances; The bend sensor is generate from 
 60K Ohms to 75K Ohms depending on the angle that it's bent.
 
-**Objective**
-
+# **Objective**
 My objective for this project is to use the flex sensor to light/fade two LEDs, displaying the resistance amount, as well as displaying the angle.
 
-**Components**
-
+# **Components**
 The Components needed for this project are the following:
 
 * Arduino Uno
@@ -21,8 +17,7 @@ The Components needed for this project are the following:
 * LEDs
 * Resistors
 
-**Calculating for the maximum voltage output**
-
+# **Calculating for the maximum voltage output**
 To calculate for the maximum voltage output, I used Voltage divider formula: 
 
 (Vout) = ((Vin) * ((R1) / (R1 + R2)))
@@ -40,8 +35,7 @@ the data table below is what I used to calculate the voltage output:
 
 As highlighted with the red box; the maximum amount of voltage is when R2 is from 24K Ohm to 25K Ohm, which produces a voltage of about 2.1 V.
 
-**The Circuit**
-
+# **The Circuit**
 The following is the circuit for this project. 
 1. Connect 5V to VCC. 
 2. GND to GND.
@@ -49,13 +43,13 @@ The following is the circuit for this project.
 4. Connect Pin 3 to 1K Ohm resistor that is connected to the red LED.
 5. Connect Pin 6 to 1K ohm resistor that is connected to the green LED.
 
-**The Code**
+# **The Code**
 
 (Insert picture here)
 
 The picture above shows the code on how to light up the led (Original Code):
 
-How it works:
+**How it works:**
 
 First it reads the analog value from the flex sensor in the line:
 * value = analogRead(flexPin);
@@ -72,7 +66,7 @@ Lastly, it sends PWM value to LED:
 
 The picture above is the code for displaying resistance amount and bend angle (Added Value):
 
-How it works:
+**How it works:**
 
 First it reads the analog value:
 * int flexADC = analogRead(flexPin);
@@ -90,12 +84,14 @@ Finally to print out the resistance amount and bend angle do the following:
 * Serial.println("Resistance: " + String(flexResistance) + " ohms");
 * Serial.println("Bend Angle: " + String(angle) + " degrees");
 
-**Issues**
-
+# **Issues/Challenges**
 My original objective for the project it to toggle on and off multiple LEDs depending on what angle it's bend, however do to the fact that the sensor itself have a tolerance of about + or - 30%, it is quite difficult for me to manage this objective, therefore I decided to make one LED fade and the other light up when sensor is straight, and vice versa when it's bend, as well as displaying the resistance amount and bend angle.
 
-**Citation**
+Some challenges that I've came across are figuring out the right amount of resistance for the LEDs and flex sensors. when I put too much resistance, the light became too dim, vice versa when I put too little resistance, the light won't turn off all the way.
 
+One other challenge I had is identifying the analog values (ADC) for each LEDs.
+
+# **Citation**
 * [Source 1](http://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/?ALLSTEPS)
 * [Source 2](https://www.youtube.com/watch?v=4RO0KdsH93o)
 * [Source 3](https://www.youtube.com/watch?v=WKUfcxjvUI4)
