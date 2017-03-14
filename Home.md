@@ -68,5 +68,12 @@ Then it calculates the voltage by using the analog value multiply by VCC and the
 Next, to find the resistance amount, divide VCC by the voltage and then subtract 1 from it, then take that number and multiply by the constant resistor (R2):
 * float flexResistance = Resistor2 * (VCC / flexVoltage - 1.0);
 
+To find the angle, all it needs to be done is to map the resistance amount calculated in previous step, the resistance amount when it's straight, the resistance amount when it's bend, and the angle from 0 degrees to 180 degrees:
+* float angle = map(flexResistance, STRAIGHT_RESISTANCE, BEND_RESISTANCE, 0, 180.0);
+
+Finally to print out the resistance amount and bend angle do the following:
+* Serial.println("Resistance: " + String(flexResistance) + " ohms");
+* Serial.println("Bend Angle: " + String(angle) + " degrees");
 
 **Issues**
+My original objective for the project it to toggle on and off multiple LEDs depending on what angle it's bend, however do to the fact that the sensor itself have a tolerance of about + or - 30%, it is quite diffucalt for me to manage this objective, therefore I decided to make one LED fade and the other light up when sensor is straight, and vice versa when it's bend.
