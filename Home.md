@@ -55,5 +55,18 @@ Lastly, it sends PWM value to LED:
 * analogWrite(ledPinR, valueR);          //Send PWM value to Red LED
 * analogWrite(ledPinG, valueG);          //Send PWM value to Green LED
 
+The picture below is the code for displaying resistance amount and bend angle:
+
+How it works:
+
+First it reads the analog value:
+* int flexADC = analogRead(flexPin);
+
+Then it calculates the voltage by using the analog value multiply by VCC and then divided by 1023:
+* float flexVoltage = flexADC * VCC / 1023.0; (Analog value ranges from 0 to 1023) 
+
+Next, to find the resistance amount, divide VCC by the voltage and then subtract 1 from it, then take that number and multiply by the constant resistor (R2):
+* float flexResistance = Resistor2 * (VCC / flexVoltage - 1.0);
+
 
 **Issues**
