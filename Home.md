@@ -34,9 +34,26 @@ whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount fr
 The following is the circuit for this project. 
 1. Connect 5V to VCC. 
 2. GND to GND.
-3. Connect Pin A0 to flex sensor.
-4. Connect Pin 3 to red LED.
-5. Connect Pin 6 to green LED.
+3. Connect Pin A0 to flex sensor along with a 24400 Ohm resistor.
+4. Connect Pin 3 to 1K Ohm resistor that is connected to the red LED.
+5. Connect Pin 6 to 1K ohm resistor that is connected to the green LED.
+
+**The Code**
+
+The picture below shows the code on how to light up the led:
+
+How it works:
+
+First it reads the analog value from the flex sensor in the line:
+* value = analogRead(flexPin);
+
+Then it maps the analog values to PWM values in the following lines:
+* valueR = map(value, 50, 700, 0, 255); //(Red LED)
+* valueG = map(value, 700, 270, 0, 255); //(Green LED)
+
+Lastly, it sends PWM value to LED:
+* analogWrite(ledPinR, valueR);          //Send PWM value to Red LED
+* analogWrite(ledPinG, valueG);          //Send PWM value to Green LED
 
 
 **Issues**
