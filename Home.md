@@ -29,6 +29,8 @@ To calculate for the maximum voltage output, I used Voltage divider formula:
 
 whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount from flex sensor, and R2 is the resistance amount for a constant resistor. 
 
+the data table below is what I used
+
 **The Circuit**
 
 The following is the circuit for this project. 
@@ -40,7 +42,9 @@ The following is the circuit for this project.
 
 **The Code**
 
-The picture below shows the code on how to light up the led:
+(Insert picture here)
+
+The picture above shows the code on how to light up the led (Original Code):
 
 How it works:
 
@@ -55,7 +59,9 @@ Lastly, it sends PWM value to LED:
 * analogWrite(ledPinR, valueR);          //Send PWM value to Red LED
 * analogWrite(ledPinG, valueG);          //Send PWM value to Green LED
 
-The picture below is the code for displaying resistance amount and bend angle:
+(Insert picture here)
+
+The picture above is the code for displaying resistance amount and bend angle (Added Value):
 
 How it works:
 
@@ -76,4 +82,9 @@ Finally to print out the resistance amount and bend angle do the following:
 * Serial.println("Bend Angle: " + String(angle) + " degrees");
 
 **Issues**
+
 My original objective for the project it to toggle on and off multiple LEDs depending on what angle it's bend, however do to the fact that the sensor itself have a tolerance of about + or - 30%, it is quite diffucalt for me to manage this objective, therefore I decided to make one LED fade and the other light up when sensor is straight, and vice versa when it's bend.
+
+**Citation**
+
+[Source](http://www.instructables.com/id/How-to-use-a-Flex-Sensor-Arduino-Tutorial/?ALLSTEPS)
