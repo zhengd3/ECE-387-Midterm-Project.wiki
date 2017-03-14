@@ -17,6 +17,8 @@ The Components needed for this project are the following:
 * LEDs
 * Resistors
 
+(Insert picture here)
+
 # **Calculating for the maximum voltage output**
 To calculate for the maximum voltage output, I used Voltage divider formula: 
 
@@ -36,6 +38,8 @@ the data table below is what I used to calculate the voltage output:
 As highlighted with the red box; the maximum amount of voltage is when R2 is from 24K Ohm to 25K Ohm, which produces a voltage of about 2.1 V.
 
 # **The Circuit**
+(Insert picture here)
+
 The following is the circuit for this project. 
 1. Connect 5V to VCC. 
 2. GND to GND.
