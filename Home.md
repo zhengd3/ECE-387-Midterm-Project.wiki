@@ -8,7 +8,7 @@ One side of the sensor is printed with a polymer ink that has conductive particl
 60K Ohms to 75K Ohms depending on the angle that it's bent.
 
 **Objective**
-
+My objective for this project is to use the flex sensor to light/fade two LEDs, as well as displaying the resistance amount and displaying the angle.
 
 
 **Materials Needed**
