@@ -29,7 +29,16 @@ To calculate for the maximum voltage output, I used Voltage divider formula:
 
 whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount from flex sensor, and R2 is the resistance amount for a constant resistor. 
 
-the data table below is what I used
+the data table below is what I used to calculate the voltage output:
+
+(Insert picture here)
+
+* The first column is R2. It is incremented by 1000 Ohm.
+* The second column is R1 when it's straight (~10K Ohm). I used the formula above to calculate the voltage output.
+* The third column is R1 when it's bend (~60K Ohm). Again, I used the formula above to calculate the voltage output.
+* The fourth column is the difference between R1 (bend) and R1 (straight).
+
+As highlighted with the red box; the maximum amount of voltage is when R2 is from 24K Ohm to 25K Ohm, which produces a voltage of about 2.1 V.
 
 **The Circuit**
 
