@@ -25,9 +25,12 @@ To calculate for the maximum voltage output, I used Voltage divider formula:
 
 (Vout) = ((Vin) * ((R1) / (R1 + R2)))
 
-whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount from flex sensor, and R2 is the resistance amount for a constant resistor. 
+whereas:
+* Vin is the 5V input from the Arduino Uno
+* R1 is the resistance amount from flex sensor
+* R2 is the resistance amount for a constant resistor. 
 
-the data table below is what I used to calculate the voltage output:
+The data table below is what I used to calculate the voltage output:
 
 ![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Voltage%20Data%20Table.png)
 
