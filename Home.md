@@ -18,7 +18,7 @@ The Components needed for this project are the following:
 * LEDs
 * Resistors
 
-(Insert picture here)
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Components.png)
 
 # **Calculating for the maximum voltage output**
 To calculate for the maximum voltage output, I used Voltage divider formula: 
