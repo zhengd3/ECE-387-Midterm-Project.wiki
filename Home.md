@@ -39,9 +39,9 @@ the data table below is what I used to calculate the voltage output:
 As highlighted with the red box; the maximum amount of voltage is when R2 is from 24K Ohm to 25K Ohm, which produces a voltage of about 2.1 V.
 
 # **The Circuit**
-(Insert picture here)
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/The%20Circuit.png)
 
-The following is the circuit for this project. 
+The following is the circuit for connecting one LED and flex sensor. (The second LED should be exactly the same)
 1. Connect 5V to VCC. 
 2. GND to GND.
 3. Connect Pin A0 to flex sensor along with a 24400 Ohm resistor.
