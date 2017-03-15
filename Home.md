@@ -30,6 +30,8 @@ whereas:
 * R1 is the resistance amount from flex sensor
 * R2 is the resistance amount for a constant resistor. 
 
+***
+
 The data table below is what I used to calculate the voltage output:
 
 ![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Voltage%20Data%20Table.png)
@@ -71,6 +73,7 @@ Lastly, it sends PWM value to LED:
 * analogWrite(ledPinG, valueG);          //Send PWM value to Green LED
 
 ***
+
 ![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Displaying%20Resistance%20and%20Angle.png)
 
 The picture above is the code for displaying resistance amount and bend angle (Added Value):
