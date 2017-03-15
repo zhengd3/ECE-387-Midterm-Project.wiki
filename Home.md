@@ -29,7 +29,7 @@ whereas Vin is the 5V input from the Arduino Uno, R1 is the resistance amount fr
 
 the data table below is what I used to calculate the voltage output:
 
-(Insert picture here)
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Voltage%20Data%20Table.png)
 
 * The first column is R2. It is incremented by 1000 Ohm.
 * The second column is R1 when it's straight (~10K Ohm). I used the formula above to calculate the voltage output.
