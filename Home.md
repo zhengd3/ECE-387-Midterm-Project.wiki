@@ -13,7 +13,7 @@ My objective for this project is to use the flex sensor to light/fade two LEDs, 
 The Components needed for this project are the following:
 
 * Arduino Uno
-* Breadboard
+* Breadboard 
 * Flex Sensor
 * LEDs
 * Resistors
