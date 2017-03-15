@@ -59,8 +59,8 @@ First it reads the analog value from the flex sensor in the line:
 * value = analogRead(flexPin);
 
 Then it maps the analog values to PWM values in the following lines:
-* valueR = map(value, 50, 700, 0, 255); //(Red LED)
-* valueG = map(value, 700, 270, 0, 255); //(Green LED)
+* int valueR = map(value, 50, 700, 0, 255); //(Red LED)
+* int valueG = map(value, 700, 250, 0, 255); //(Green LED)
 
 Lastly, it sends PWM value to LED:
 * analogWrite(ledPinR, valueR);          //Send PWM value to Red LED
@@ -73,19 +73,19 @@ The picture above is the code for displaying resistance amount and bend angle (A
 **How it works:**
 
 First it reads the analog value:
-* int flexADC = analogRead(flexPin);
+* value = analogRead(flexPin);
 
 Then it calculates the voltage by using the analog value multiply by VCC and then divided by 1023:
-* float flexVoltage = flexADC * VCC / 1023.0; (Analog value ranges from 0 to 1023) 
+* float Voltage = value * VCC / 1023.0; (Analog value ranges from 0 to 1023) 
 
 Next, to find the resistance amount, divide VCC by the voltage and then subtract 1 from it, then take that number and multiply by the constant resistor (R2):
-* float flexResistance = Resistor2 * (VCC / flexVoltage - 1.0);
+* float Resistance = R2 * (VCC / Voltage - 1.0);
 
 To find the angle, all it needs to be done is to map the resistance amount calculated in previous step, the resistance amount when it's straight, the resistance amount when it's bend, and the angle from 0 degrees to 180 degrees:
-* float angle = map(flexResistance, STRAIGHT_RESISTANCE, BEND_RESISTANCE, 0, 180.0);
+* float angle = map(Resistance, Straight, Bend, 0, 180.0);
 
 Finally to print out the resistance amount and bend angle do the following:
-* Serial.println("Resistance: " + String(flexResistance) + " ohms");
+* Serial.println("Resistance: " + String(Resistance) + " ohms");
 * Serial.println("Bend Angle: " + String(angle) + " degrees");
 
 # **Issues/Challenges**
