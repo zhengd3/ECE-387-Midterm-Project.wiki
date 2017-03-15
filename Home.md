@@ -26,7 +26,9 @@ The Components needed for this project are the following:
 # **Calculating for the maximum voltage output**
 To calculate for the maximum voltage output, I used Voltage divider formula: 
 
-(Vout) = ((Vin) * ((R1) / (R1 + R2)))
+![(Vout) = ((Vin) * ((R1) / (R1 + R2)))](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Formula.png)
+
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Voltage%20Divider.png)
 
 whereas:
 * Vin is the 5V input from the Arduino Uno
