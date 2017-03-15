@@ -50,9 +50,9 @@ The following is the circuit for connecting one LED and flex sensor. (The second
 
 # **The Code**
 
-(Insert picture here)
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Lighting%20up%20LED.png)
 
-The picture above shows the code on how to light up the led (Original Code):
+The picture above shows the code on how to light up the led:
 
 **How it works:**
 
@@ -67,7 +67,8 @@ Lastly, it sends PWM value to LED:
 * analogWrite(ledPinR, valueR);          //Send PWM value to Red LED
 * analogWrite(ledPinG, valueG);          //Send PWM value to Green LED
 
-(Insert picture here)
+***
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Displaying%20Resistance%20and%20Angle.png)
 
 The picture above is the code for displaying resistance amount and bend angle (Added Value):
 
