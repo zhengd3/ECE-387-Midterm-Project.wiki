@@ -81,7 +81,7 @@ Lastly, it sends PWM value to LED:
 
 ![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Displaying%20Resistance%20and%20Angle.png)
 
-The picture above is the code for displaying resistance amount and bend angle (Added Value):
+The picture above is the code for displaying resistance amount and bend angle:
 
 **How it works:**
 
