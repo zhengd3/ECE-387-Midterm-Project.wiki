@@ -101,6 +101,10 @@ Finally to print out the resistance amount and bend angle do the following:
 * Serial.println("Resistance: " + String(Resistance) + " ohms");
 * Serial.println("Bend Angle: " + String(angle) + " degrees");
 
+You can go to the left side panel in the Arduino Editor and click on Serial Monitor to see the results. It should look something like the following:
+
+![](https://github.com/zhengd3/ECE-387-Midterm-Project/blob/master/Pictures/Result.png)
+
 # **Issues/Challenges**
 My original objective for the project it to toggle on and off multiple LEDs depending on what angle it's bend, however do to the fact that the sensor itself have a tolerance of about + or - 30%, it is quite difficult for me to manage this objective, therefore I decided to make one LED fade and the other light up when sensor is straight, and vice versa when it's bend, as well as displaying the resistance amount and bend angle.
 
